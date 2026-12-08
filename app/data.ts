@@ -1,4 +1,4 @@
-export const places = 
+export const places = [
   { name: 'Auto Elétrico Britos', category: 'Auto Elétrica', city: 'Mauá-SP', phone: '(11) 97308-0350' },
   { name: 'Auto Elétrica Moacir', category: 'Auto Elétrica', city: 'Mauá-SP', phone: '(11) 4514-2287' },
   { name: 'Auto Elétrica Paraná Tecnologia Automotiva', category: 'Auto Elétrica', city: 'Mauá-SP', phone: '(11) 94399-9949' },
