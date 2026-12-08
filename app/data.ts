@@ -174,7 +174,7 @@ export const places = [
   { name: 'Guinchos Adutora', category: 'Guincho', city: 'Mauá-SP', phone: '(11) 94217-1082' },
   { name: 'Mateus Guincho', category: 'Guincho', city: 'Mauá-SP', phone: '(11) 96421-1336' },
   { name: 'Auto Elétrica e Mecânica R.E', category: 'Auto Elétrica', city: 'Mauá-SP', phone: '(11) 93379-3934' },
-  { name: 'Auto Elétrico Magini', category: 'Auto Elétrica', city: 'Mauá-SP', phone: '(11) 98641-8087'
+  { name: 'Auto Elétrico Magini', category: 'Auto Elétrica', city: 'Mauá-SP', phone: '(11) 98641-8087'},
   { name: 'Borracharia Do Godoi', category: 'Borracharia', city: 'Louveira-SP', phone: '(19) 99975-3668' },
   { name: 'Borracharia Roda Bem', category: 'Borracharia', city: 'Louveira-SP', phone: '(11) 96401-1283' },
   { name: 'Borracharia Rolim', category: 'Borracharia', city: 'Louveira-SP', phone: '(19) 99760-4967' },
